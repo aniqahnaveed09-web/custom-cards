@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+    
+
+
+@font-face{
+    font-family:"Poppins";
+    src: url(Poppins/Poppins-Bold.ttf)
+}
+
+
+
+@font-face{
+font-family:playfair;
+src:url(Playfair/Playfair-Italic-VariableFont_opsz\,wdth\,wght.ttf)
+
+}
+
+
+.card-01{
+    background-color: rgb(179, 222, 230);
+     width: 200px;
+    height:300px ;
+    box-shadow: 20px 20px 20px rgb(120 120 120);
+    font-family: "Roboto", sans-serif;
+}
+
+.card-02{
+    background-color: rgb(250, 203, 171);
+    width: 200px;
+     height:300px ;
+     box-shadow: 20px 20px 20px rgb(120 120 120);
+     font-family: "Poppins";
+}
+
+.card-03{
+    background-color: rgb(206, 233, 204);
+     width: 200px;
+     font-family:playfair;
+     font-weight: bolder;
+     height: 300px ;
+    box-shadow:  20px 20px 20px rgb(120 120 120);
+}
+
+
+.card-04{
+    background-color: rgb(210, 197, 242) ;
+     width: 200px;
+      font-family: "Open Sans", sans-serif;
+     height: 300px ;
+      box-shadow:  20px 20px 20px rgb(120 120 120);
+}
+.card-05{
+    background-color: rgb(224, 224, 224) ;
+    font-family: Arial, Helvetica, sans-serif; 
+    width: 200px;
+     height: 300px ;
+      box-shadow:  20px 20px 20px rgb(120 120 120);
+}
+.card-06{
+    background-color: rgb(251, 229, 168) ;
+     width: 200px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     height: 300px ;
+      box-shadow:  20px 20px 20px rgb(120 120 120);
+}
+
+
+
+
+
+
+
+
+
+
+
+
